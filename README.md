@@ -12,11 +12,17 @@ This project focuses on procurement data analysis and supplier performance evalu
 
 ## Tools Used
 - Microsoft Excel
-- Power BI
 - Data Analysis
 
 ## Project Files
-Files and analysis will be uploaded here.
+| File | Description |
+|---|---|
+| `Procurement_Project.pdf` | Procurement project report and business analysis |
+| `Procurement_Data.xlsx` | Raw data, data cleaning, calculations and supplier analysis |
 
 ## Key Insights
-To be updated after completing the analysis.
+- Evaluated supplier performance using procurement-related metrics.
+- Analysed purchasing data to identify spending patterns and cost distribution.
+- Assessed supplier contribution and purchasing concentration.
+- Identified opportunities to improve procurement efficiency and supplier management.
+- Developed data-driven recommendations to support strategic purchasing decisions.
